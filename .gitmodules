@@ -1,0 +1,6 @@
+[submodule "services/new-api"]
+	path = services/new-api
+	url = https://github.com/QuantumNous/new-api.git
+[submodule "services/sub2api"]
+	path = services/sub2api
+	url = https://github.com/Wei-Shaw/sub2api.git
