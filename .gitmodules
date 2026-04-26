@@ -1,0 +1,6 @@
+[submodule "vibecodingspace/ai-gateway/services/new-api"]
+	path = vibecodingspace/ai-gateway/services/new-api
+	url = https://github.com/QuantumNous/new-api.git
+[submodule "vibecodingspace/ai-gateway/services/sub2api"]
+	path = vibecodingspace/ai-gateway/services/sub2api
+	url = https://github.com/Wei-Shaw/sub2api.git
